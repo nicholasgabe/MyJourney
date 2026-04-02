@@ -1,0 +1,418 @@
+@import "variables";
+@import "mixins";
+
+// overall grid formatting
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+  background-color: $grid-bgcolor;
+  color: $grid-font-color;
+  padding: 20px;
+}
+
+// individual grid item formatting
+.grid-item {
+  position: relative;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.grid-item:hover {
+  cursor: pointer;
+}
+
+// grid item image formatting
+.grid-item img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+// grid overlay title
+.grid-item h3 {
+  font-size: 35px;
+}
+
+// specific grid item placement and formatting
+.item1 {
+  grid-column: 1;
+  grid-row: 1;
+  z-index: 1;
+}
+
+.txt1 {
+  grid-column: 1;
+  grid-row: 1;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt1:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item2 {
+  grid-column: 2;
+  grid-row: 1;
+  z-index: 1;
+}
+
+.txt2 {
+  grid-column: 2;
+  grid-row: 1;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt2:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item3 {
+  grid-column: 3;
+  grid-row: 1;
+  z-index: 1;
+}
+
+.txt3 {
+  grid-column: 3;
+  grid-row: 1;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt3:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item4 {
+  grid-column: 1;
+  grid-row: 2;
+  z-index: 1;
+}
+
+.txt4 {
+  grid-column: 1;
+  grid-row: 2;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt4:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item5 {
+  grid-column: 2;
+  grid-row: 2;
+  z-index: 1;
+}
+
+.txt5 {
+  grid-column: 2;
+  grid-row: 2;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt5:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item6 {
+  grid-column: 3;
+  grid-row: 2;
+  z-index: 1;
+}
+
+.txt6 {
+  grid-column: 3;
+  grid-row: 2;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt6:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item7 {
+  grid-column: 1;
+  grid-row: 3;
+  z-index: 1;
+}
+
+.txt7 {
+  grid-column: 1;
+  grid-row: 3;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt7:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item8 {
+  grid-column: 2;
+  grid-row: 3;
+  z-index: 1;
+}
+
+.txt8 {
+  grid-column: 2;
+  grid-row: 3;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt8:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+.item9 {
+  grid-column: 3;
+  grid-row: 3;
+  z-index: 1;
+}
+
+.txt9 {
+  grid-column: 3;
+  grid-row: 3;
+  z-index: 2;
+  background-color: $grid-overlay-bgcolor;
+  align-items: center;
+  width: 396px;
+  height: 268px;
+}
+
+.txt9:hover {
+  background-color: $grid-overlay-hovercolor;
+}
+
+// adjusting grid size to avoid clipping
+@media screen and (min-width: 900px) and (max-width: 1325px) {
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 10px;
+    padding: 20px;
+  }
+
+  .item1 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .txt1 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .item2 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .txt2 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .item3 {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .txt3 {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .item4 {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .txt4 {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .item5 {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .txt5 {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .item6 {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .txt6 {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .item7 {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .txt7 {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .item8 {
+    grid-column: 2;
+    grid-row: 4;
+  }
+
+  .txt8 {
+    grid-column: 2;
+    grid-row: 4;
+  }
+
+  .item9 {
+    display: none;
+  }
+
+  .txt9 {
+    display: none;
+  }
+}
+
+// adjusting grid size again to avoid clipping and to fit smaller screens
+@media screen and (max-width: 900px) {
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 10px;
+    padding: 20px;
+  }
+
+  .item1 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .txt1 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .item2 {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .txt2 {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .item3 {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .txt3 {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .item4 {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .txt4 {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .item5 {
+    grid-column: 1;
+    grid-row: 5;
+  }
+
+  .txt5 {
+    grid-column: 1;
+    grid-row: 5;
+  }
+
+  .item6 {
+    grid-column: 1;
+    grid-row: 6;
+  }
+
+  .txt6 {
+    grid-column: 1;
+    grid-row: 6;
+  }
+
+  .item7 {
+    grid-column: 1;
+    grid-row: 7;
+  }
+
+  .txt7 {
+    grid-column: 1;
+    grid-row: 7;
+  }
+
+  .item8 {
+    grid-column: 1;
+    grid-row: 8;
+  }
+
+  .txt8 {
+    grid-column: 1;
+    grid-row: 8;
+  }
+
+  .item9 {
+    grid-column: 1;
+    grid-row: 9;
+  }
+
+  .txt9 {
+    grid-column: 1;
+    grid-row: 9;
+  }
+}

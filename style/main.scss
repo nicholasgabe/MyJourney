@@ -1,0 +1,321 @@
+@import "_grid";
+@import "mixins";
+@import "variables";
+
+@include navigation-text;
+
+// general site formatting
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: $bgcolor;
+  font-family: $main-font;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+// navigation formatting
+.navigation-bar {
+  overflow: hidden;
+  background-color: $bgcolor;
+}
+
+// navigation tab formatting
+.tab {
+  float: right;
+}
+
+.tab a:hover {
+  background-color: $bgcolor-hover;
+}
+
+// general button formatting
+.button {
+  color: $font-color;
+  text-decoration: none;
+}
+
+// nav title
+.nameplate {
+  float: left;
+  display: block;
+  background-color: $bgcolor;
+  text-align: center;
+  padding: 25px;
+}
+
+// individual tabs in nav bar
+.unique-tab {
+  display: block;
+  background-color: $bgcolor;
+  color: $font-color;
+  text-decoration: none;
+  text-align: center;
+  padding: 25px;
+}
+
+// dominant header image formatting
+.main-image {
+  height: 110vh;
+  background-position: center;
+  background-size: cover;
+  background-image: url(https://www.ucf.edu/wp-content/blogs.dir/20/files/2019/08/UCF-Downtown_-15-1198x800.jpg);
+}
+
+// dominant header image overlay formatting
+.main-image-overlay {
+  width: 100%;
+  height: 110vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: $overlay-bgcolor;
+}
+
+// my journey title overlay
+.overlay-title {
+  color: $overlay-font-color;
+  letter-spacing: 5px;
+  text-align: center;
+  font-size: 10rem;
+  position: absolute;
+  z-index: 1;
+}
+
+// read more button formatting
+.overlay-button {
+  background-color: $bgcolor;
+  padding: 20px;
+  padding-left: 45px;
+  padding-right: 45px;
+  font-family: $nav-font;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 80%;
+  z-index: 0;
+}
+
+.overlay-button:hover {
+  background-color: $bgcolor-hover;
+  cursor: pointer;
+}
+
+// general description div formatting
+.description-container {
+  padding: 30px;
+}
+
+// journey description div formatting
+.journey-desc-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  max-width: fit-content;
+  margin: auto;
+  gap: 20px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  border: 2px solid $grid-bgcolor;
+}
+
+// journey description formatting
+.journey-desc {
+  background-color: $bgcolor;
+  color: $font-color;
+  max-width: 700px;
+  line-height: 30px;
+  font-size: 22px;
+  text-align: justify;
+  padding: 50px;
+}
+
+// portrait formatting
+.journey-profile {
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+}
+
+// button hidden until 500px width
+.hidden-button {
+  display: none;
+}
+
+// digital media description div formatting
+.dig-desc-container {
+  padding: 60px;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid $grid-bgcolor;
+}
+
+// digital media image formatting
+.dig-desc-container img {
+  padding-bottom: 35px;
+}
+
+// digital media description formatting
+.dig-desc {
+  background-color: $bgcolor;
+  color: $font-color;
+  font-size: 22px;
+  line-height: 35px;
+  text-align: justify;
+  max-width: 920px;
+}
+
+// formatting for smaller screen laptops and large tablets
+@media screen and (min-width: 1000px) and (max-width: 1200px) {
+  .main-image {
+    height: 75vh;
+  }
+
+  .main-image-overlay {
+    height: 75vh;
+  }
+
+  .overlay-title {
+    font-size: 7rem;
+  }
+
+  .overlay-button {
+    top: 60%;
+  }
+
+  .journey-desc-container {
+    display: flex;
+    padding: 60px;
+    max-width: 1100px;
+    flex-direction: column-reverse;
+  }
+
+  .journey-desc {
+    max-width: 920px;
+    line-height: 40px;
+    padding: 18px;
+  }
+
+  .journey-profile {
+    max-width: 475px;
+  }
+}
+
+// formatting for regular to small tablets
+@media screen and (min-width: 600px) and (max-width: 1000px) {
+  .main-image {
+    height: 75vh;
+  }
+
+  .main-image-overlay {
+    height: 75vh;
+  }
+
+  .overlay-title {
+    font-size: 7rem;
+  }
+
+  .overlay-button {
+    top: 60%;
+  }
+
+  .journey-desc-container {
+    display: flex;
+    padding: 60px;
+    max-width: 1100px;
+    flex-direction: column-reverse;
+  }
+
+  .journey-desc {
+    max-width: fit-content;
+    line-height: 35px;
+    padding: 18px;
+  }
+
+  .journey-profile {
+    max-width: 475px;
+  }
+
+  .dig-image {
+    max-width: 450px;
+  }
+}
+
+// formatting for phones
+@media screen and (max-width: 600px) {
+  .main-image {
+    height: 55vh;
+  }
+
+  .main-image-overlay {
+    height: 55vh;
+  }
+
+  .overlay-title {
+    font-size: 6rem;
+  }
+
+  .overlay-button {
+    display: none;
+  }
+
+  .journey-desc-container {
+    display: flex;
+    padding: 60px;
+    max-width: 1100px;
+    flex-direction: column-reverse;
+  }
+
+  .journey-desc {
+    display: none;
+  }
+
+  .journey-profile {
+    display: none;
+  }
+
+  .hidden-button {
+    background-color: $grid-bgcolor;
+    padding: 20px;
+    font-family: $nav-font;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .button {
+    color: $bgcolor;
+    text-decoration: none;
+  }
+
+  .dig-image {
+    display: none;
+  }
+}
